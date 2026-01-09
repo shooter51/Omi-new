@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lecture-notes",
+    "name": "Lecture Notes",
+    "author": "Omi Community",
+    "description": "Transform lecture recordings into structured study notes. Creates summaries, key terms, homework tracking, exam hints, review questions, and flashcards from your class recordings.",
+    "image": "/plugins/logos/lecture-notes.png",
+    "capabilities": ["external_integration"],
+    "external_integration": {
+      "triggers_on": "transcript_processed",
+      "webhook_url": "{PLUGIN_BASE_URL}/webhook/transcript",
+      "setup_completed_url": "{PLUGIN_BASE_URL}/webhook/setup-status",
+      "setup_instructions_file_path": "/plugins/instructions/lecture-notes/README.md",
+      "auth_steps": []
+    },
+    "memory_prompt": "If this conversation appears to be from a lecture or class setting, extract and organize: 1) Main topics covered, 2) Key terms and definitions, 3) Homework assignments or deadlines mentioned, 4) Topics the instructor emphasized for exams. Focus only on educational content.",
+    "chat_prompt": "You are a helpful study assistant for the Lecture Notes plugin. Help the user review their lecture notes, quiz themselves on key terms, prepare for exams, and understand difficult concepts from their recorded classes. Be encouraging and educational.",
+    "deleted": false,
+    "category": "education",
+    "rating_avg": null,
+    "rating_count": 0,
+    "installs": 0,
+    "enabled": true,
+    "private": false
+  }
+]
